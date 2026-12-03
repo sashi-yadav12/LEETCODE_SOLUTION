@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1679-max-number-of-k-sum-pairs](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1732-find-the-highest-altitude](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1732-find-the-highest-altitude) |
 | [1833-maximum-ice-cream-bars](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1833-maximum-ice-cream-bars) |
+| [3043-find-the-length-of-the-longest-common-prefix](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 ## Two Pointers
 |  |
 | ------- |
@@ -42,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1679-max-number-of-k-sum-pairs) |
+| [3043-find-the-length-of-the-longest-common-prefix](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 ## Sorting
 |  |
 | ------- |
@@ -59,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0014-longest-common-prefix) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [3043-find-the-length-of-the-longest-common-prefix](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 ## Binary Search
 |  |
 | ------- |
@@ -77,4 +80,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0014-longest-common-prefix) |
+| [3043-find-the-length-of-the-longest-common-prefix](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 <!---LeetCode Topics End-->
