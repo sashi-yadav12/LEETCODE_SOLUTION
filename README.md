@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0011-container-with-most-water) |
 | [0014-longest-common-prefix](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0014-longest-common-prefix) |
+| [0015-3sum](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0042-trapping-rain-water) |
 | [0643-maximum-average-subarray-i](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0724-find-pivot-index) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0011-container-with-most-water) |
+| [0015-3sum](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0042-trapping-rain-water) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Dynamic Programming
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0015-3sum](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0015-3sum) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1833-maximum-ice-cream-bars](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1833-maximum-ice-cream-bars) |
 ## Sliding Window
