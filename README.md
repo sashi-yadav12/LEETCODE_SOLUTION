@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1207-unique-number-of-occurrences](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1207-unique-number-of-occurrences) |
+| [1657-determine-if-two-strings-are-close](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/2215-find-the-difference-of-two-arrays) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
@@ -54,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0015-3sum) |
+| [1657-determine-if-two-strings-are-close](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1833-maximum-ice-cream-bars](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1833-maximum-ice-cream-bars) |
 ## Sliding Window
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0014-longest-common-prefix) |
 | [1456-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1456-maximum-number-of-vowels-in-a-substring-of-given-length) |
+| [1657-determine-if-two-strings-are-close](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1657-determine-if-two-strings-are-close) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 ## Binary Search
 |  |
@@ -82,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting Sort
 |  |
 | ------- |
+| [1657-determine-if-two-strings-are-close](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1657-determine-if-two-strings-are-close) |
 | [1833-maximum-ice-cream-bars](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1833-maximum-ice-cream-bars) |
 ## Trie
 |  |
