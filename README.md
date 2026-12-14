@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1732-find-the-highest-altitude](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1732-find-the-highest-altitude) |
 | [1833-maximum-ice-cream-bars](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1833-maximum-ice-cream-bars) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2352-equal-row-and-column-pairs](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/2352-equal-row-and-column-pairs) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 ## Two Pointers
 |  |
@@ -50,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1657-determine-if-two-strings-are-close](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1657-determine-if-two-strings-are-close) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1679-max-number-of-k-sum-pairs) |
 | [2215-find-the-difference-of-two-arrays](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/2215-find-the-difference-of-two-arrays) |
+| [2352-equal-row-and-column-pairs](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/2352-equal-row-and-column-pairs) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
 ## Sorting
 |  |
@@ -92,4 +94,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0014-longest-common-prefix) |
 | [3043-find-the-length-of-the-longest-common-prefix](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/3043-find-the-length-of-the-longest-common-prefix) |
+## Matrix
+|  |
+| ------- |
+| [2352-equal-row-and-column-pairs](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/2352-equal-row-and-column-pairs) |
+## Simulation
+|  |
+| ------- |
+| [2352-equal-row-and-column-pairs](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/2352-equal-row-and-column-pairs) |
 <!---LeetCode Topics End-->
