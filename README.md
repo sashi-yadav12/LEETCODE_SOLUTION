@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0042-trapping-rain-water) |
 | [0643-maximum-average-subarray-i](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0724-find-pivot-index) |
@@ -28,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0015-3sum) |
 | [0018-4sum](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0027-remove-element](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0027-remove-element) |
 | [0042-trapping-rain-water](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/0042-trapping-rain-water) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/sashi-yadav12/LEETCODE_SOLUTION/tree/master/1679-max-number-of-k-sum-pairs) |
 ## Dynamic Programming
